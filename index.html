@@ -59,7 +59,7 @@
           </div>
         </div>
 
-                <aside class="terminal-card premium-terminal" aria-label="Console de démonstration animée">
+                        <aside class="terminal-card premium-terminal terminal-running" aria-label="Console de démonstration animée">
           <div class="terminal-aura" aria-hidden="true"></div>
           <div class="terminal-top">
             <div class="terminal-window-dots" aria-hidden="true">
@@ -68,20 +68,22 @@
               <span class="terminal-dot dot-green"></span>
             </div>
             <strong>zemora@premium-console</strong>
-            <span class="terminal-status"><span class="status-pulse"></span>Live build</span>
+            <span class="terminal-status"><span class="status-pulse"></span><span id="terminal-status-label">Live build</span></span>
           </div>
           <div class="terminal-body">
             <div class="terminal-screen-glow" aria-hidden="true"></div>
-            <p class="terminal-line terminal-line-command" style="--line-delay: 0.05s"><span class="prompt">user@zemora:~$</span> <span class="terminal-command">zemora create premium-site</span><span class="terminal-loader" aria-hidden="true"><i></i><i></i><i></i></span></p>
-            <p class="terminal-response terminal-line" style="--line-delay: 0.45s">Structure créée • Hero calibré • UI prête <span class="terminal-check">✓</span></p>
-            <p class="terminal-line terminal-line-command" style="--line-delay: 0.85s"><span class="prompt">user@zemora:~$</span> <span class="terminal-command">zemora deploy discord-bot</span><span class="terminal-loader" aria-hidden="true"><i></i><i></i><i></i></span></p>
-            <p class="terminal-response terminal-line" style="--line-delay: 1.25s">Bot en ligne • Logs actifs • Tickets prêts <span class="terminal-check">✓</span></p>
-            <p class="terminal-line terminal-line-command" style="--line-delay: 1.65s"><span class="prompt">user@zemora:~$</span> <span class="terminal-command">zemora polish responsive</span><span class="terminal-loader" aria-hidden="true"><i></i><i></i><i></i></span></p>
-            <p class="terminal-response terminal-line" style="--line-delay: 2.05s">Mobile fluide • Desktop net • SEO propre <span class="terminal-check">✓</span></p>
-            <p class="terminal-live-row" aria-live="polite"><span class="prompt">zemora@live:~$</span> <span id="terminal-live-text">optimisation du rendu premium</span><span class="terminal-cursor" aria-hidden="true"></span></p>
+            <div class="terminal-stream" id="terminal-stream" aria-live="polite">
+              <p class="terminal-line terminal-line-command"><span class="prompt">user@zemora:~$</span> zemora create premium-site<span class="terminal-typing-dots"><i></i><i></i><i></i></span></p>
+            </div>
+            <p class="terminal-live-row" aria-live="polite"><span class="prompt">zemora@live:~$</span> <span id="terminal-live-text">préparation du rendu premium</span><span class="terminal-cursor" aria-hidden="true"></span></p>
             <div class="terminal-progress" aria-label="Progression du projet">
-              <span class="terminal-progress-head"><strong>Build quality</strong><em>98%</em></span>
-              <span class="terminal-progress-track"><i></i></span>
+              <span class="terminal-progress-head"><strong>Build quality</strong><em id="terminal-quality-value">91%</em></span>
+              <span class="terminal-progress-track"><i id="terminal-progress-fill"></i></span>
+            </div>
+            <div class="terminal-metrics" aria-label="Métriques live">
+              <span><strong id="metric-ui">0</strong> UI polish</span>
+              <span><strong id="metric-mobile">0</strong> mobile checks</span>
+              <span><strong id="metric-speed">0</strong> ms load feel</span>
             </div>
           </div>
           <div class="terminal-stats">

@@ -317,6 +317,13 @@ if (activeChatId) {
 
 // ZEMORA PREMIUM TERMINAL
 const terminalLiveText = document.getElementById("terminal-live-text");
+const terminalStream = document.getElementById("terminal-stream");
+const terminalQualityValue = document.getElementById("terminal-quality-value");
+const terminalProgressFill = document.getElementById("terminal-progress-fill");
+const terminalStatusLabel = document.getElementById("terminal-status-label");
+const metricUi = document.getElementById("metric-ui");
+const metricMobile = document.getElementById("metric-mobile");
+const metricSpeed = document.getElementById("metric-speed");
 const terminalPhrases = [
   "optimisation du rendu premium",
   "scan mobile: boutons tactiles OK",
@@ -324,27 +331,111 @@ const terminalPhrases = [
   "déploiement: assets compressés",
   "audit visuel: hero calibré"
 ];
+const terminalStatuses = ["Live build", "Polishing", "Deploying", "Optimized"];
+const terminalScript = [
+  { type: "command", prompt: "user@zemora:~$", text: "zemora create premium-site", wait: 420 },
+  { type: "response", text: "Structure créée • Hero calibré • UI prête ✓", wait: 520 },
+  { type: "command", prompt: "user@zemora:~$", text: "zemora animate console --alive", wait: 420 },
+  { type: "response", text: "Points live • Curseur actif • Scan lumineux ✓", wait: 520 },
+  { type: "command", prompt: "user@zemora:~$", text: "zemora polish responsive", wait: 420 },
+  { type: "response", text: "Mobile fluide • Desktop net • SEO propre ✓", wait: 520 },
+  { type: "command", prompt: "user@zemora:~$", text: "zemora deploy github-pages", wait: 420 },
+  { type: "response", text: "Lien public prêt • Cache rafraîchi • Rendu premium ✓", wait: 900 }
+];
 let terminalPhraseIndex = 0;
+let terminalStatusIndex = 0;
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function createDots() {
+  const dots = document.createElement("span");
+  dots.className = "terminal-typing-dots";
+  dots.setAttribute("aria-hidden", "true");
+  dots.innerHTML = "<i></i><i></i><i></i>";
+  return dots;
+}
+
+async function typeTerminalLine(entry) {
+  if (!terminalStream) return;
+
+  const line = document.createElement("p");
+  line.className = "terminal-line is-new " + (entry.type === "response" ? "terminal-response" : "terminal-line-command");
+
+  if (entry.prompt) {
+    const prompt = document.createElement("span");
+    prompt.className = "prompt";
+    prompt.textContent = entry.prompt + " ";
+    line.appendChild(prompt);
+  }
+
+  const text = document.createElement("span");
+  text.className = entry.type === "command" ? "terminal-command" : "terminal-output";
+  line.appendChild(text);
+  line.appendChild(createDots());
+  terminalStream.appendChild(line);
+  terminalStream.scrollTop = terminalStream.scrollHeight;
+
+  for (const char of entry.text) {
+    text.textContent += char;
+    await sleep(entry.type === "command" ? 22 : 10);
+  }
+
+  line.querySelector(".terminal-typing-dots")?.remove();
+  if (entry.type === "response" && line.textContent.includes("✓")) {
+    line.innerHTML = line.innerHTML.replace("✓", '<span class="terminal-check">✓</span>');
+  }
+  await sleep(entry.wait || 350);
+}
+
+async function runTerminalLoop() {
+  if (!terminalStream || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  while (true) {
+    terminalStream.innerHTML = "";
+    for (const entry of terminalScript) {
+      await typeTerminalLine(entry);
+    }
+    await sleep(900);
+  }
+}
+
+function animateMetric(node, min, max, suffix = "") {
+  if (!node) return;
+  const next = Math.floor(min + Math.random() * (max - min + 1));
+  node.textContent = String(next) + suffix;
+}
 
 if (terminalLiveText) {
   setInterval(() => {
     terminalPhraseIndex = (terminalPhraseIndex + 1) % terminalPhrases.length;
     terminalLiveText.animate(
-      [
-        { opacity: 1, transform: "translateY(0)" },
-        { opacity: 0, transform: "translateY(-4px)" }
-      ],
-      { duration: 160, easing: "ease-out" }
+      [{ opacity: 1, transform: "translateY(0)" }, { opacity: 0, transform: "translateY(-7px)" }],
+      { duration: 170, easing: "ease-out" }
     ).onfinish = () => {
       terminalLiveText.textContent = terminalPhrases[terminalPhraseIndex];
       terminalLiveText.animate(
-        [
-          { opacity: 0, transform: "translateY(4px)" },
-          { opacity: 1, transform: "translateY(0)" }
-        ],
-        { duration: 220, easing: "ease-out" }
+        [{ opacity: 0, transform: "translateY(7px)" }, { opacity: 1, transform: "translateY(0)" }],
+        { duration: 240, easing: "ease-out" }
       );
     };
-  }, 2200);
+  }, 1800);
 }
+
+setInterval(() => {
+  const quality = 92 + Math.floor(Math.random() * 8);
+  if (terminalQualityValue) terminalQualityValue.textContent = String(quality) + "%";
+  if (terminalProgressFill) terminalProgressFill.style.setProperty("--quality", String(quality) + "%");
+  terminalStatusIndex = (terminalStatusIndex + 1) % terminalStatuses.length;
+  if (terminalStatusLabel) terminalStatusLabel.textContent = terminalStatuses[terminalStatusIndex];
+  animateMetric(metricUi, 94, 100, "%");
+  animateMetric(metricMobile, 18, 32);
+  animateMetric(metricSpeed, 24, 64);
+}, 1100);
+
+animateMetric(metricUi, 94, 100, "%");
+animateMetric(metricMobile, 18, 32);
+animateMetric(metricSpeed, 24, 64);
+runTerminalLoop().catch(() => {});
 // END ZEMORA PREMIUM TERMINAL

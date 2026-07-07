@@ -1659,3 +1659,136 @@ body::before {
   }
 }
 /* END ZEMORA PREMIUM PASS */
+
+/* ZEMORA OBVIOUS TERMINAL MOTION */
+.terminal-stream {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 9px;
+  min-height: 206px;
+}
+
+.terminal-stream .terminal-line {
+  margin: 0;
+  min-height: 25px;
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+.terminal-stream .terminal-line.is-new {
+  animation: terminalPop 0.24s ease-out both;
+}
+
+.terminal-stream .terminal-response {
+  padding-left: 18px;
+  border-left: 2px solid rgba(134, 240, 199, 0.28);
+}
+
+.terminal-typing-dots,
+.terminal-loader {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.terminal-typing-dots i,
+.terminal-loader i {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent-warm);
+  opacity: 0.28;
+  animation: loaderDot 0.7s ease-in-out infinite;
+}
+
+.terminal-typing-dots i:nth-child(2),
+.terminal-loader i:nth-child(2) { animation-delay: 0.12s; }
+.terminal-typing-dots i:nth-child(3),
+.terminal-loader i:nth-child(3) { animation-delay: 0.24s; }
+
+.terminal-live-row {
+  overflow: hidden;
+}
+
+.terminal-live-row::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -40%;
+  width: 34%;
+  background: linear-gradient(90deg, transparent, rgba(134, 240, 199, 0.14), transparent);
+  animation: liveRowSweep 1.9s ease-in-out infinite;
+}
+
+.terminal-progress-track i {
+  width: var(--quality, 91%);
+  transition: width 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.terminal-metrics {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.terminal-metrics span {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  border: 1px solid rgba(158, 181, 214, 0.12);
+  border-radius: 14px;
+  padding: 10px;
+  color: #9fb0c8;
+  background: rgba(255, 255, 255, 0.04);
+  font-family: "Manrope", sans-serif;
+  font-size: 0.72rem;
+  line-height: 1.2;
+}
+
+.terminal-metrics strong {
+  color: #f6fbff;
+  font-size: 1.03rem;
+  line-height: 1;
+}
+
+#terminal-status-label {
+  min-width: 72px;
+}
+
+@keyframes terminalPop {
+  from { opacity: 0; transform: translateY(8px) scale(0.985); filter: blur(2px); }
+  to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+}
+
+@keyframes liveRowSweep {
+  0% { transform: translateX(0); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateX(410%); opacity: 0; }
+}
+
+@media (max-width: 760px) {
+  .terminal-stream {
+    min-height: 190px;
+    gap: 8px;
+  }
+
+  .terminal-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .terminal-stream {
+    min-height: 178px;
+  }
+
+  .terminal-stream .terminal-response {
+    padding-left: 12px;
+  }
+}
+/* END ZEMORA OBVIOUS TERMINAL MOTION */
