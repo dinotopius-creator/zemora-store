@@ -1201,3 +1201,461 @@ textarea {
     padding: 12px 14px;
   }
 }
+
+/* ZEMORA PREMIUM PASS */
+body {
+  background:
+    radial-gradient(circle at 14% 12%, rgba(134, 240, 199, 0.22), transparent 28%),
+    radial-gradient(circle at 84% 9%, rgba(255, 201, 120, 0.18), transparent 24%),
+    radial-gradient(circle at 50% 110%, rgba(57, 193, 175, 0.13), transparent 34%),
+    linear-gradient(180deg, #08111f 0%, #101a2d 46%, #081120 100%);
+}
+
+body::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    radial-gradient(circle at center, rgba(134, 240, 199, 0.16), transparent 1px);
+  background-size: 36px 36px, 36px 36px, 120px 120px;
+  opacity: 0.34;
+}
+
+.hero-premium {
+  position: relative;
+  perspective: 1400px;
+}
+
+.hero-premium::before {
+  content: "";
+  position: absolute;
+  inset: -44px -28px auto;
+  height: 380px;
+  pointer-events: none;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, rgba(134, 240, 199, 0.12), rgba(255, 201, 120, 0.09), transparent);
+  filter: blur(38px);
+  opacity: 0.9;
+  animation: premiumSweep 8s ease-in-out infinite alternate;
+}
+
+.hero-copy {
+  min-height: 100%;
+}
+
+.hero h1 {
+  text-wrap: balance;
+  background: linear-gradient(110deg, #ffffff 0%, #dff9ef 34%, #ffc978 70%, #ffffff 100%);
+  background-size: 240% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: titleSheen 8s linear infinite;
+}
+
+.hero-badge {
+  box-shadow: inset 0 0 18px rgba(134, 240, 199, 0.07), 0 12px 34px rgba(134, 240, 199, 0.08);
+}
+
+.hero-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.hero-trust-grid span {
+  border: 1px solid rgba(158, 181, 214, 0.14);
+  border-radius: 16px;
+  padding: 12px 13px;
+  color: #dfe8f6;
+  background: rgba(255, 255, 255, 0.045);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.premium-terminal {
+  min-height: 100%;
+  transform: translateZ(0);
+  background:
+    linear-gradient(145deg, rgba(12, 22, 40, 0.92), rgba(5, 11, 22, 0.86)),
+    radial-gradient(circle at 20% 0%, rgba(134, 240, 199, 0.16), transparent 38%),
+    radial-gradient(circle at 88% 18%, rgba(255, 201, 120, 0.12), transparent 34%);
+  box-shadow:
+    0 34px 90px rgba(0, 0, 0, 0.42),
+    0 0 0 1px rgba(134, 240, 199, 0.16),
+    0 0 70px rgba(57, 193, 175, 0.16);
+  animation: terminalFloat 6.5s ease-in-out infinite;
+}
+
+.premium-terminal::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 18%, rgba(255, 255, 255, 0.08) 42%, transparent 56%);
+  transform: translateX(-130%);
+  animation: glassFlash 7s ease-in-out infinite;
+}
+
+.terminal-aura {
+  position: absolute;
+  inset: auto 34px -54px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(134, 240, 199, 0.2), transparent 68%);
+  filter: blur(18px);
+  opacity: 0.8;
+}
+
+.terminal-top {
+  justify-content: space-between;
+  padding-bottom: 4px;
+}
+
+.terminal-window-dots {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+}
+
+.terminal-dot {
+  box-shadow: 0 0 18px currentColor;
+}
+
+.dot-red { color: #ff8a7a; }
+.dot-yellow { color: #f4c266; }
+.dot-green { color: #76e0be; animation: liveDot 1.8s ease-in-out infinite; }
+
+.terminal-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(134, 240, 199, 0.18);
+  background: rgba(134, 240, 199, 0.08);
+  color: #dff9ef;
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.status-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 rgba(134, 240, 199, 0.7);
+  animation: pulseRing 1.6s ease-out infinite;
+}
+
+.terminal-body {
+  position: relative;
+  overflow: hidden;
+  min-height: 362px;
+  padding: 20px;
+  font-family: "SFMono-Regular", "Cascadia Mono", "Consolas", monospace;
+  background:
+    linear-gradient(180deg, rgba(2, 7, 15, 0.92), rgba(3, 10, 20, 0.78)),
+    radial-gradient(circle at 16% 18%, rgba(134, 240, 199, 0.11), transparent 30%);
+}
+
+.terminal-body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.035) 1px, transparent 1px, transparent 5px);
+  opacity: 0.2;
+}
+
+.terminal-body::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -34%;
+  height: 34%;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, rgba(134, 240, 199, 0.13), transparent);
+  animation: terminalScan 5.2s linear infinite;
+}
+
+.terminal-screen-glow {
+  position: absolute;
+  inset: -20% -12%;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(134, 240, 199, 0.13), transparent 30%),
+    radial-gradient(circle at 80% 70%, rgba(255, 201, 120, 0.08), transparent 28%);
+  filter: blur(18px);
+  animation: screenGlow 6s ease-in-out infinite alternate;
+}
+
+.terminal-line,
+.terminal-live-row,
+.terminal-progress {
+  position: relative;
+  z-index: 1;
+}
+
+.terminal-line {
+  opacity: 0;
+  transform: translateY(8px);
+  animation: terminalLineIn 0.58s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: var(--line-delay, 0s);
+}
+
+.terminal-line-command {
+  color: #edf7ff;
+}
+
+.terminal-command {
+  color: #f7fbff;
+}
+
+.prompt {
+  text-shadow: 0 0 18px rgba(134, 240, 199, 0.3);
+}
+
+.terminal-loader {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 8px;
+  transform: translateY(-1px);
+}
+
+.terminal-loader i {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent-warm);
+  opacity: 0.34;
+  animation: loaderDot 1.1s ease-in-out infinite;
+}
+
+.terminal-loader i:nth-child(2) { animation-delay: 0.16s; }
+.terminal-loader i:nth-child(3) { animation-delay: 0.32s; }
+
+.terminal-check {
+  color: var(--accent);
+  text-shadow: 0 0 18px rgba(134, 240, 199, 0.45);
+}
+
+.terminal-live-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  margin: 16px 0 0;
+  padding: 12px 13px;
+  border: 1px solid rgba(134, 240, 199, 0.13);
+  border-radius: 16px;
+  background: rgba(134, 240, 199, 0.045);
+  color: #dce6f5;
+}
+
+.terminal-cursor {
+  width: 9px;
+  height: 18px;
+  background: var(--accent);
+  box-shadow: 0 0 16px rgba(134, 240, 199, 0.55);
+  animation: cursorBlink 1s steps(2, start) infinite;
+}
+
+.terminal-progress {
+  display: grid;
+  gap: 9px;
+  margin-top: 16px;
+}
+
+.terminal-progress-head {
+  display: flex;
+  justify-content: space-between;
+  color: #dfe8f6;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.84rem;
+}
+
+.terminal-progress-head em {
+  color: var(--accent-warm);
+  font-style: normal;
+  font-weight: 900;
+}
+
+.terminal-progress-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.terminal-progress-track i {
+  display: block;
+  width: 98%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), var(--accent-warm));
+  box-shadow: 0 0 20px rgba(134, 240, 199, 0.3);
+  animation: progressGlow 2.6s ease-in-out infinite alternate;
+}
+
+.terminal-stats article {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.025));
+}
+
+.button-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.button-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, 0.26), transparent 54%);
+  transform: translateX(-130%);
+  transition: transform 0.6s ease;
+}
+
+.button-primary:hover::after {
+  transform: translateX(130%);
+}
+
+@keyframes premiumSweep {
+  to { transform: translate3d(3%, 2%, 0) scale(1.04); }
+}
+
+@keyframes titleSheen {
+  to { background-position: -240% center; }
+}
+
+@keyframes terminalFloat {
+  0%, 100% { transform: translateY(0) rotateX(0deg) rotateY(0deg); }
+  50% { transform: translateY(-8px) rotateX(0.6deg) rotateY(-0.8deg); }
+}
+
+@keyframes glassFlash {
+  0%, 62% { transform: translateX(-130%); opacity: 0; }
+  72% { opacity: 0.8; }
+  100% { transform: translateX(130%); opacity: 0; }
+}
+
+@keyframes liveDot {
+  0%, 100% { transform: scale(1); filter: brightness(1); }
+  50% { transform: scale(1.25); filter: brightness(1.4); }
+}
+
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(134, 240, 199, 0.58); }
+  100% { box-shadow: 0 0 0 10px rgba(134, 240, 199, 0); }
+}
+
+@keyframes terminalScan {
+  to { top: 100%; }
+}
+
+@keyframes screenGlow {
+  to { transform: translate3d(4%, -3%, 0) scale(1.04); }
+}
+
+@keyframes terminalLineIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes loaderDot {
+  0%, 100% { opacity: 0.28; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-3px); }
+}
+
+@keyframes cursorBlink {
+  50% { opacity: 0; }
+}
+
+@keyframes progressGlow {
+  to { filter: brightness(1.18); box-shadow: 0 0 34px rgba(255, 201, 120, 0.25); }
+}
+
+@media (max-width: 1040px) {
+  .premium-terminal {
+    animation: none;
+  }
+
+  .terminal-body {
+    min-height: 330px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-trust-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .terminal-top {
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .terminal-status {
+    order: 3;
+    width: fit-content;
+  }
+
+  .terminal-body {
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .terminal-live-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-trust-grid span {
+    font-size: 0.82rem;
+    padding: 11px 12px;
+  }
+
+  .terminal-body p,
+  .terminal-live-row {
+    font-size: 0.82rem;
+  }
+
+  .terminal-loader {
+    margin-left: 4px;
+  }
+
+  .terminal-stats article {
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-premium::before,
+  .hero h1,
+  .premium-terminal,
+  .premium-terminal::after,
+  .dot-green,
+  .status-pulse,
+  .terminal-body::after,
+  .terminal-screen-glow,
+  .terminal-line,
+  .terminal-loader i,
+  .terminal-cursor,
+  .terminal-progress-track i {
+    animation: none !important;
+  }
+
+  .terminal-line {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* END ZEMORA PREMIUM PASS */

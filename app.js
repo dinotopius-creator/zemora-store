@@ -314,3 +314,37 @@ supportClose?.addEventListener("click", () => {
 if (activeChatId) {
   startChatPolling();
 }
+
+// ZEMORA PREMIUM TERMINAL
+const terminalLiveText = document.getElementById("terminal-live-text");
+const terminalPhrases = [
+  "optimisation du rendu premium",
+  "scan mobile: boutons tactiles OK",
+  "animation console: latence 0 ms",
+  "déploiement: assets compressés",
+  "audit visuel: hero calibré"
+];
+let terminalPhraseIndex = 0;
+
+if (terminalLiveText) {
+  setInterval(() => {
+    terminalPhraseIndex = (terminalPhraseIndex + 1) % terminalPhrases.length;
+    terminalLiveText.animate(
+      [
+        { opacity: 1, transform: "translateY(0)" },
+        { opacity: 0, transform: "translateY(-4px)" }
+      ],
+      { duration: 160, easing: "ease-out" }
+    ).onfinish = () => {
+      terminalLiveText.textContent = terminalPhrases[terminalPhraseIndex];
+      terminalLiveText.animate(
+        [
+          { opacity: 0, transform: "translateY(4px)" },
+          { opacity: 1, transform: "translateY(0)" }
+        ],
+        { duration: 220, easing: "ease-out" }
+      );
+    };
+  }, 2200);
+}
+// END ZEMORA PREMIUM TERMINAL

@@ -38,7 +38,7 @@
     </header>
 
     <main id="home">
-      <section class="hero reveal">
+      <section class="hero reveal hero-premium">
         <div class="hero-copy">
           <p class="hero-badge">Sites premium • Bots Discord • Minecraft • VPS</p>
           <h1>Zemora, ton développeur pour lancer des projets propres, stylés et sérieux.</h1>
@@ -51,24 +51,38 @@
             <a class="button button-primary" href="https://discord.gg/86nrmSnhrT" target="_blank" rel="noreferrer">Discuter sur Discord</a>
             <a class="button button-secondary" href="#services">Découvrir mes services</a>
           </div>
+
+          <div class="hero-trust-grid" aria-label="Garanties rapides">
+            <span>Design premium</span>
+            <span>Mobile impeccable</span>
+            <span>Mise en ligne propre</span>
+          </div>
         </div>
 
-        <aside class="terminal-card" aria-label="Console de démonstration">
+                <aside class="terminal-card premium-terminal" aria-label="Console de démonstration animée">
+          <div class="terminal-aura" aria-hidden="true"></div>
           <div class="terminal-top">
-            <span class="terminal-dot dot-red"></span>
-            <span class="terminal-dot dot-yellow"></span>
-            <span class="terminal-dot dot-green"></span>
-            <strong>zemora@console</strong>
+            <div class="terminal-window-dots" aria-hidden="true">
+              <span class="terminal-dot dot-red"></span>
+              <span class="terminal-dot dot-yellow"></span>
+              <span class="terminal-dot dot-green"></span>
+            </div>
+            <strong>zemora@premium-console</strong>
+            <span class="terminal-status"><span class="status-pulse"></span>Live build</span>
           </div>
           <div class="terminal-body">
-            <p><span class="prompt">user@zemora:~$</span> zemora create premium-site</p>
-            <p class="terminal-response">Structure créée • Hero calibré • UI prête ✓</p>
-            <p><span class="prompt">user@zemora:~$</span> zemora deploy discord-bot</p>
-            <p class="terminal-response">Bot en ligne • Logs actifs • Tickets prêts ✓</p>
-            <p><span class="prompt">user@zemora:~$</span> zemora build minecraft-portal</p>
-            <p class="terminal-response">Vote, boutique, lore et portail communautaire ✓</p>
-            <p><span class="prompt">user@zemora:~$</span> zemora status</p>
-            <p class="terminal-response">Projet clair • Rendu crédible • Déploiement prêt ✓</p>
+            <div class="terminal-screen-glow" aria-hidden="true"></div>
+            <p class="terminal-line terminal-line-command" style="--line-delay: 0.05s"><span class="prompt">user@zemora:~$</span> <span class="terminal-command">zemora create premium-site</span><span class="terminal-loader" aria-hidden="true"><i></i><i></i><i></i></span></p>
+            <p class="terminal-response terminal-line" style="--line-delay: 0.45s">Structure créée • Hero calibré • UI prête <span class="terminal-check">✓</span></p>
+            <p class="terminal-line terminal-line-command" style="--line-delay: 0.85s"><span class="prompt">user@zemora:~$</span> <span class="terminal-command">zemora deploy discord-bot</span><span class="terminal-loader" aria-hidden="true"><i></i><i></i><i></i></span></p>
+            <p class="terminal-response terminal-line" style="--line-delay: 1.25s">Bot en ligne • Logs actifs • Tickets prêts <span class="terminal-check">✓</span></p>
+            <p class="terminal-line terminal-line-command" style="--line-delay: 1.65s"><span class="prompt">user@zemora:~$</span> <span class="terminal-command">zemora polish responsive</span><span class="terminal-loader" aria-hidden="true"><i></i><i></i><i></i></span></p>
+            <p class="terminal-response terminal-line" style="--line-delay: 2.05s">Mobile fluide • Desktop net • SEO propre <span class="terminal-check">✓</span></p>
+            <p class="terminal-live-row" aria-live="polite"><span class="prompt">zemora@live:~$</span> <span id="terminal-live-text">optimisation du rendu premium</span><span class="terminal-cursor" aria-hidden="true"></span></p>
+            <div class="terminal-progress" aria-label="Progression du projet">
+              <span class="terminal-progress-head"><strong>Build quality</strong><em>98%</em></span>
+              <span class="terminal-progress-track"><i></i></span>
+            </div>
           </div>
           <div class="terminal-stats">
             <article>
