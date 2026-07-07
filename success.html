@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paiement reussi - Zemora</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="admin-body">
+  <main class="login-card card account-success-card">
+    <p class="eyebrow">Paiement</p>
+    <h1 id="success-title">Paiement termine</h1>
+    <p class="admin-copy" id="success-copy">Le paiement a ete accepte. Ton espace client te permet maintenant de suivre l'avancement de ta commande.</p>
+    <div class="pill" id="order-number">Commande : chargement...</div>
+    <div class="hero-actions success-actions">
+      <a class="button primary" href="./account.html">Acceder a mon compte</a>
+      <a class="button secondary" href="./index.html">Retour a la boutique</a>
+    </div>
+  </main>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const provider = params.get("provider") || "";
+    const orderId = params.get("orderId") || window.localStorage.getItem("zemoraLastOrderId");
+    const orderNode = document.getElementById("order-number");
+    const titleNode = document.getElementById("success-title");
+    const copyNode = document.getElementById("success-copy");
+    if (orderNode && orderId) {
+      orderNode.textContent = `Commande : #${orderId}`;
+    }
+    if (provider === "paypal") {
+      if (titleNode) {
+        titleNode.textContent = "Commande PayPal en attente";
+      }
+      if (copyNode) {
+        copyNode.textContent = "Ton lien PayPal a ete ouvert. Une fois le paiement envoye, la commande reste en attente jusqu'a verification manuelle.";
+      }
+    }
+  </script>
+</body>
+</html>
+

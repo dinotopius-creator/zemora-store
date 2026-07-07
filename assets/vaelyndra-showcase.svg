@@ -1,0 +1,53 @@
+<svg width="1600" height="920" viewBox="0 0 1600 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="920" rx="40" fill="#0B0710"/>
+  <rect width="1600" height="920" fill="url(#bg)"/>
+  <circle cx="1290" cy="112" r="230" fill="#E8BE82" fill-opacity=".08"/>
+  <circle cx="266" cy="180" r="250" fill="#BB80FF" fill-opacity=".10"/>
+  <rect x="66" y="58" width="1468" height="804" rx="30" fill="#120E17" stroke="rgba(255,255,255,.12)"/>
+  <rect x="66" y="58" width="1468" height="54" rx="30" fill="#18121F"/>
+  <circle cx="112" cy="85" r="8" fill="#FF8B7B"/>
+  <circle cx="138" cy="85" r="8" fill="#F6C66F"/>
+  <circle cx="164" cy="85" r="8" fill="#73D7B8"/>
+  <rect x="248" y="74" width="356" height="22" rx="11" fill="#241B2E"/>
+  <rect x="104" y="154" width="620" height="626" rx="28" fill="url(#leftPanel)" stroke="rgba(255,255,255,.08)"/>
+  <text x="154" y="232" fill="#D6C4EA" font-family="Georgia, serif" font-size="30" letter-spacing="8">VAELYNDRA</text>
+  <text x="154" y="318" fill="#F6F0FF" font-family="Georgia, serif" font-size="88">Dark elegance</text>
+  <text x="154" y="402" fill="#F6F0FF" font-family="Georgia, serif" font-size="88">&amp; memorable brand</text>
+  <text x="154" y="470" fill="#9C91AE" font-family="Arial, sans-serif" font-size="28">Atmosphere, hierarchy, premium typography and a cinematic layout.</text>
+  <rect x="154" y="536" width="210" height="56" rx="28" fill="#E8BE82"/>
+  <text x="204" y="572" fill="#180E0A" font-family="Arial, sans-serif" font-size="22" font-weight="700">ENTER SITE</text>
+  <rect x="386" y="536" width="228" height="56" rx="28" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)"/>
+  <text x="438" y="572" fill="#EFE5FF" font-family="Arial, sans-serif" font-size="22" font-weight="700">CASE STUDY</text>
+  <rect x="820" y="154" width="614" height="626" rx="28" fill="#1A1421" stroke="rgba(255,255,255,.08)"/>
+  <rect x="864" y="198" width="526" height="350" rx="24" fill="url(#heroCard)"/>
+  <rect x="864" y="580" width="166" height="130" rx="18" fill="#140F1B" stroke="rgba(255,255,255,.10)"/>
+  <rect x="1060" y="580" width="166" height="130" rx="18" fill="#140F1B" stroke="rgba(255,255,255,.10)"/>
+  <rect x="1256" y="580" width="134" height="130" rx="18" fill="#140F1B" stroke="rgba(255,255,255,.10)"/>
+  <text x="890" y="258" fill="#E8BE82" font-family="Arial, sans-serif" font-size="20">Editoral brand system</text>
+  <text x="890" y="318" fill="#FFFFFF" font-family="Georgia, serif" font-size="52">Luxury landing</text>
+  <text x="890" y="368" fill="#FFFFFF" font-family="Georgia, serif" font-size="52">with strong contrast</text>
+  <rect x="890" y="410" width="156" height="10" rx="5" fill="#6D5F81"/>
+  <rect x="890" y="434" width="210" height="10" rx="5" fill="#6D5F81"/>
+  <rect x="890" y="458" width="184" height="10" rx="5" fill="#6D5F81"/>
+  <text x="902" y="642" fill="#EDE4F7" font-family="Arial, sans-serif" font-size="24" font-weight="700">Visual direction</text>
+  <text x="902" y="674" fill="#91859F" font-family="Arial, sans-serif" font-size="18">Hero, tone, hierarchy</text>
+  <text x="1098" y="642" fill="#EDE4F7" font-family="Arial, sans-serif" font-size="24" font-weight="700">High-end feeling</text>
+  <text x="1098" y="674" fill="#91859F" font-family="Arial, sans-serif" font-size="18">Premium presence</text>
+  <text x="1278" y="642" fill="#EDE4F7" font-family="Arial, sans-serif" font-size="24" font-weight="700">UX</text>
+  <text x="1278" y="674" fill="#91859F" font-family="Arial, sans-serif" font-size="18">Clarity</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09060D"/>
+      <stop offset="1" stop-color="#120B16"/>
+    </linearGradient>
+    <linearGradient id="leftPanel" x1="104" y1="154" x2="724" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#191120"/>
+      <stop offset="1" stop-color="#100B15"/>
+    </linearGradient>
+    <linearGradient id="heroCard" x1="864" y1="198" x2="1390" y2="548" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B2B4B"/>
+      <stop offset=".52" stop-color="#241828"/>
+      <stop offset="1" stop-color="#0F0A14"/>
+    </linearGradient>
+  </defs>
+</svg>

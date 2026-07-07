@@ -1,0 +1,39 @@
+<svg width="1600" height="920" viewBox="0 0 1600 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="920" rx="40" fill="#0C1012"/>
+  <rect width="1600" height="920" fill="url(#sky)"/>
+  <rect x="70" y="60" width="1460" height="800" rx="30" fill="rgba(9,14,12,.84)" stroke="rgba(255,255,255,.10)"/>
+  <rect x="70" y="60" width="1460" height="62" rx="30" fill="#111816"/>
+  <text x="132" y="100" fill="#D6F6D6" font-family="Arial, sans-serif" font-size="22" font-weight="700">ARCANE REALMS NETWORK</text>
+  <rect x="120" y="164" width="1360" height="330" rx="28" fill="url(#hero)"/>
+  <text x="184" y="254" fill="#C1FF9A" font-family="Arial, sans-serif" font-size="22" font-weight="700">SEASON 04 LIVE</text>
+  <text x="184" y="336" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="74" font-weight="800">Minecraft server website</text>
+  <text x="184" y="410" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="74" font-weight="800">with lore, classes and shop</text>
+  <rect x="184" y="448" width="240" height="62" rx="20" fill="#A8F07A"/>
+  <text x="246" y="488" fill="#13200E" font-family="Arial, sans-serif" font-size="26" font-weight="800">JOIN NOW</text>
+  <rect x="446" y="448" width="238" height="62" rx="20" fill="rgba(0,0,0,.28)" stroke="rgba(255,255,255,.16)"/>
+  <text x="500" y="488" fill="#F0FFE8" font-family="Arial, sans-serif" font-size="26" font-weight="800">WATCH TRAILER</text>
+  <rect x="120" y="530" width="320" height="264" rx="24" fill="#101815"/>
+  <rect x="464" y="530" width="320" height="264" rx="24" fill="#101815"/>
+  <rect x="808" y="530" width="320" height="264" rx="24" fill="#101815"/>
+  <rect x="1152" y="530" width="328" height="264" rx="24" fill="#101815"/>
+  <text x="156" y="596" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="30" font-weight="700">Factions</text>
+  <text x="156" y="636" fill="#8AB092" font-family="Arial, sans-serif" font-size="18">Clans, alliances, wars, ranking.</text>
+  <text x="500" y="596" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="30" font-weight="700">Classes</text>
+  <text x="500" y="636" fill="#8AB092" font-family="Arial, sans-serif" font-size="18">Mage, assassin, tank, support.</text>
+  <text x="844" y="596" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="30" font-weight="700">Economy</text>
+  <text x="844" y="636" fill="#8AB092" font-family="Arial, sans-serif" font-size="18">Store, battle pass, rewards.</text>
+  <text x="1188" y="596" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="30" font-weight="700">Community</text>
+  <text x="1188" y="636" fill="#8AB092" font-family="Arial, sans-serif" font-size="18">Events, Discord, vote and support.</text>
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A27"/>
+      <stop offset=".5" stop-color="#121C17"/>
+      <stop offset="1" stop-color="#0C1012"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="120" y1="164" x2="1480" y2="494" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D5C31"/>
+      <stop offset=".55" stop-color="#18261D"/>
+      <stop offset="1" stop-color="#2F1A34"/>
+    </linearGradient>
+  </defs>
+</svg>

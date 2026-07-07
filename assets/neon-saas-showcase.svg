@@ -1,0 +1,37 @@
+<svg width="1600" height="920" viewBox="0 0 1600 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="920" rx="40" fill="#07111D"/>
+  <rect x="60" y="54" width="1480" height="812" rx="30" fill="#0C1828" stroke="rgba(255,255,255,.10)"/>
+  <rect x="60" y="54" width="1480" height="60" rx="30" fill="#101F34"/>
+  <circle cx="108" cy="84" r="8" fill="#FF8A7A"/>
+  <circle cx="134" cy="84" r="8" fill="#F4C266"/>
+  <circle cx="160" cy="84" r="8" fill="#76E0BE"/>
+  <rect x="106" y="158" width="280" height="656" rx="24" fill="#0F1F33"/>
+  <rect x="418" y="158" width="1076" height="174" rx="24" fill="url(#header)"/>
+  <rect x="418" y="356" width="512" height="214" rx="24" fill="#111F33"/>
+  <rect x="452" y="390" width="182" height="18" rx="9" fill="#DDE7F8"/>
+  <rect x="452" y="430" width="420" height="14" rx="7" fill="#5A7196"/>
+  <rect x="452" y="458" width="388" height="14" rx="7" fill="#5A7196"/>
+  <rect x="964" y="356" width="530" height="214" rx="24" fill="#111F33"/>
+  <rect x="418" y="594" width="336" height="220" rx="24" fill="#111F33"/>
+  <rect x="778" y="594" width="336" height="220" rx="24" fill="#111F33"/>
+  <rect x="1138" y="594" width="356" height="220" rx="24" fill="#111F33"/>
+  <text x="452" y="234" fill="#8FF5D4" font-family="Arial, sans-serif" font-size="22">Operations dashboard</text>
+  <text x="452" y="284" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="54" font-weight="700">Pilotage, stats et monitoring</text>
+  <text x="452" y="500" fill="#8EA2C1" font-family="Arial, sans-serif" font-size="18">KPIs, graphes, automatisations, funnels, alerts et experience produit clean.</text>
+  <rect x="452" y="248" width="210" height="14" rx="7" fill="rgba(255,255,255,.16)"/>
+  <path d="M1002 506C1046 466 1096 432 1150 430C1210 428 1260 480 1310 460C1358 442 1382 372 1454 396" stroke="#8FF5D4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1002 482C1038 450 1078 470 1124 454C1174 436 1222 370 1286 388C1336 402 1360 454 1454 430" stroke="#FFC978" stroke-width="8" stroke-linecap="round"/>
+  <rect x="138" y="210" width="180" height="18" rx="9" fill="#DCE6F6"/>
+  <rect x="138" y="258" width="210" height="14" rx="7" fill="#597292"/>
+  <rect x="138" y="298" width="184" height="14" rx="7" fill="#597292"/>
+  <rect x="138" y="338" width="198" height="14" rx="7" fill="#597292"/>
+  <rect x="138" y="404" width="216" height="56" rx="18" fill="rgba(143,245,212,.12)" stroke="rgba(143,245,212,.35)"/>
+  <rect x="138" y="482" width="216" height="56" rx="18" fill="rgba(255,255,255,.03)"/>
+  <rect x="138" y="560" width="216" height="56" rx="18" fill="rgba(255,255,255,.03)"/>
+  <defs>
+    <linearGradient id="header" x1="418" y1="158" x2="1494" y2="332" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F223A"/>
+      <stop offset="1" stop-color="#112B46"/>
+    </linearGradient>
+  </defs>
+</svg>
